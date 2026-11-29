@@ -1,4 +1,4 @@
-# SoftUni - JavaScript Application Regular Examp 28.11.2026
+# SoftUni - JavaScript Application Regular Exam 28.11.2026
 1) Clone Repository
 2) Open repo
 3) open terminal and write: npm i | npm install
